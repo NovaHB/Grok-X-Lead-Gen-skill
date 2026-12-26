@@ -135,6 +135,34 @@ Only use parallel searches when the available search method supports them. Do no
 
 Quote only a short, relevant excerpt. If a full post link or reliable post identity is unavailable, do not fabricate one; explain the constraint. If fewer qualifying leads are found than requested, return only those that meet the criteria and say so.
 
+## How to use this skill
+
+### Add the skill to an assistant
+
+This repository publishes the file as `lead-gen.md`. For Grok, install its contents in the `x-lead-gen` skill folder as `SKILL.md` (for example, `.../skills/x-lead-gen/SKILL.md`). For another assistant, use that product's supported method for adding Markdown skills. This file does not install itself, activate a skill, or provide an X search connection.
+
+### Start a search
+
+Ask for a lead search using a trigger such as “find leads,” “scout X,” “ICP leads,” or “BANT.” Include all six ICP fields in the request. This example is ready to adapt:
+
+```text
+Scout X for leads.
+Who: US-based independent ecommerce founders
+Pain points: abandoned carts and weak repeat purchases
+Buying signals: have tried email flows or paid for ecommerce marketing tools
+Offer: an abandoned-cart optimization service
+Time window: last 14 days
+Number of leads wanted: 10
+```
+
+If the assistant asks for an ICP, fill in the missing or unclear fields before it searches. Do not assume it will infer the intended customer, offer, buying signals, time window, or lead count.
+
+### Review and refine
+
+Check the evidence link and quote for each result. BANT ratings describe evidence found in the post or available search context; the grade is a way to prioritize follow-up, not a prediction that the person will buy. If fewer leads qualify than requested, use the results returned rather than lowering the evidence bar. To refine, name the field to change, such as the time window, pain language, or maximum count, and keep the remaining ICP details explicit.
+
+The optional deep dive, refined search, and daily/weekly automation are offers for a follow-up. They require suitable authorized tools in the assistant environment; this Markdown file does not run them by itself.
+
 ## Example input
 
 ```text
